@@ -1,39 +1,11 @@
-# 📝 To‑Do List
+# Zombie Contracting Games
 
-## ✅ Completed
-- [x] Player movement  
-- [x] 360° aiming  
-- [x] Semi/auto shooting  
-- [x] 2D raycast damage  
-- [x] Enemy health + death  
-- [x] Camera shake  
-- [x] Weapon switching  
+> **Project status: Retired**
 
-## 🔧 In Progress
-- [ ]  Walking Footsteps
-- [ ]  Health UI
-- [ ]  Cave
+This project is no longer under active development. I have moved on to working on a big studio game and do not currently have the time or capacity to continue maintaining this repository.
 
-## 🎯 Planned Features
-- [ ] Bullet trails  
-- [ ] Muzzle flash VFX  
-- [ ] Enemy knockback  
-- [ ] Enemy AI (chase player)  
-- [ ] Player health UI  
-- [ ] Reloading system  
-- [ ] Ammo system  
-- [ ] Sound effects  
-- [ ] Hit flash on enemies  
-- [ ] Death animations  
-- [ ] Item pickups  
-- [ ] Multiple enemy types  
+## Looking for maintainers
 
-## 💡 Ideas / Maybe Later
-- [ ] Boss fights  
-- [ ] Dash ability  
-- [ ] Power‑ups  
-- [ ] XP + leveling  
-- [ ] Procedural rooms  
-- [ ] Save system  
+If you are interested in taking over and continuing development, please open an issue or reach out with an offer to maintain the project. Maintainers are welcome to fork or build on the existing work.
 
----
+The repository remains available for reference and community use, but there should be no expectation of updates or support unless new maintainers take ownership.
